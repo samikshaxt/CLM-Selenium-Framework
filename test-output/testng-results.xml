@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-05T12:30:38 IST" name="Default suite" finished-at="2025-11-05T12:32:28 IST" duration-ms="110049">
+    <groups>
+    </groups>
+    <test started-at="2025-11-05T12:30:38 IST" name="Default test" finished-at="2025-11-05T12:32:28 IST" duration-ms="110049">
+      <class name="testCases.TC_01_Create_OrderForm">
+        <test-method signature="verifyCreateOrderFormFlow()[pri:0, instance:testCases.TC_01_Create_OrderForm@6c67e137]" started-at="2025-11-05T12:30:38 IST" name="verifyCreateOrderFormFlow" finished-at="2025-11-05T12:32:28 IST" duration-ms="110017" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCreateOrderFormFlow -->
+      </class> <!-- testCases.TC_01_Create_OrderForm -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
