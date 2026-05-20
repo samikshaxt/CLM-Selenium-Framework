@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="SalesforceAutomationSuite">
+
+    <test name="CLMFlowTests">
+
+        <classes>
+            <class name="testCases.TC_01_Create_OrderForm"/>
+        </classes>
+
+    </test>
+
+</suite>
